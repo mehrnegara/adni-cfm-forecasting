@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "adni-cfm-forecasting: code for Patient-Specific Probabilistic Forecasting of Alzheimer's Disease via Conditional Flow Matching"
+type: software
+license: MIT
+authors:
+  - family-names: Aminy
+    given-names: Mehrnegar
+    affiliation: University of Southern California
+preferred-citation:
+  type: conference-paper
+  title: "Patient-Specific Probabilistic Forecasting of Alzheimer's Disease via Conditional Flow Matching"
+  authors:
+    - family-names: Aminy
+      given-names: Mehrnegar
+    - family-names: Jahanshad
+      given-names: Neda
+    - family-names: Duddalwar
+      given-names: Vinay
+    - family-names: Oberai
+      given-names: Assad A.
+  collection-title: "NeurIPS 2026 Workshop on World Models for High-Stakes Health"
+  year: 2026

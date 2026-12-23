@@ -1,0 +1,28 @@
+# ADNI data must never be committed: the ADNI Data Use Agreement forbids
+# redistribution. Everything under data/ except its README is ignored.
+data/*
+!data/README.md
+
+# Everything the code writes is derived from ADNI data: cohort tables,
+# checkpoints, forecasts and figures.
+outputs/
+
+# Safety net: this repository contains no tabular data or model weights.
+*.csv
+*.tsv
+*.xlsx
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Python, notebooks, editors, OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
